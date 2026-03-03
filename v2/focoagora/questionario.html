@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário Gestão do Tempo</title>
+    <link rel="stylesheet" href="css/questionario.css">
+</head>
+<body>
+  <header>
+  <a href="paginainicial.html" class="logo-link">
+    <div class="logo-area">
+      <img src="./pomodoro_files/focalogo.png" alt="Logo Foca"> 
+      <h1>FocoAgora</h1>
+    </div>
+  </a>
+  
+  <button id="hamburger-btn" aria-label="Abrir Menu">☰</button>
+
+  <nav id="main-nav">
+    <a href="sobrenos.html">Sobre nós</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="index.html">Início</a>
+    <a href="pomodoro.html">Pomodoro</a>
+  </nav>
+</header>
+    </header>
+
+    <div class="container">
+        <div id="home-page" class="page active">
+            <div class="header">
+                <h1>⏱️ Quiz Gestão do Tempo</h1>
+                <p class="subtitle">Descubra seu estilo de produtividade</p>
+            </div>
+
+            <div class="description">
+                <p>Este questionário analisa seus hábitos de gestão do tempo através de 8 perguntas estratégicas. 
+                Você receberá um perfil detalhado com recomendações personalizadas para otimizar sua produtividade.</p>
+                
+                <div class="highlights">
+                    <div class="highlight">
+                        <span>📊</span>
+                        <span>Análise de perfil</span>
+                    </div>
+                    <div class="highlight">
+                        <span>💬</span>
+                        <span>50+ respostas</span>
+                    </div>
+                    <div class="highlight">
+                        <span>🚀</span>
+                        <span>Estratégias práticas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="start-section">
+                <button id="startBtn" class="start-btn">Iniciar Questionário</button>
+                <p class="note">Baseado em metodologias de produtividade comprovadas</p>
+            </div>
+        </div>
+
+        <!-- Página do Quiz -->
+        <div id="quiz-page" class="page">
+            <div class="progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressText">Questão 1 de 8</div>
+            </div>
+
+            <div class="quiz-container">
+                <div id="questionContainer"></div>
+            </div>
+
+            <div class="nav-buttons">
+                <button id="prevBtn" class="nav-btn prev-btn" disabled>← Voltar</button>
+                <button id="nextBtn" class="nav-btn next-btn">Próxima →</button>
+                <button id="submitBtn" class="nav-btn submit-btn" style="display: none;">Ver Resultados</button>
+            </div>
+
+            <div class="tip-box">
+                <h4>💡 Dica</h4>
+                <p>Pense em como você realmente age, não como gostaria de agir</p>
+            </div>
+        </div>
+
+        <!-- Página de Resultados -->
+        <div id="results-page" class="page">
+            <div class="results-header">
+                <h1>📈 Seu Perfil de Produtividade</h1>
+                <p>Análise completa do seu estilo de gestão do tempo</p>
+            </div>
+
+            <div id="resultsContainer"></div>
+
+            <div class="action-buttons">
+                <button id="restartBtn" class="action-btn primary-btn">Refazer Questionário</button>
+                <button id="homeBtn" class="action-btn secondary-btn">Página Inicial</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        🦭 <strong>Pomodoro da Foca</strong> — Desenvolvido por 
+        <span>Pablo, Rômulo, Matheus e Pedro</span> 💙 <br>
+        <em>“Foco hoje, sucesso amanhã.”</em>
+    </footer>
+
+    <script src="js/questionario.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda | FocaAgora 🦭</title>
+  <link rel="stylesheet" href="css/agenda.css">
+  
+</head>
+
+<body>
+  <header>
+  <a href="paginainicial.html" class="logo-link">
+    <div class="logo-area">
+      <img src="./pomodoro_files/focalogo.png" alt="Logo Foca"> 
+      <h1>FocaAgora</h1>
+    </div>
+  </a>
+  
+  <button id="hamburger-btn" aria-label="Abrir Menu">☰</button>
+
+  <nav id="main-nav">
+    <a href="sobrenos.html">Sobre nós</a>
+    <a href="pomodoro.html">Pomodoro</a>
+    <a href="index.html">Início</a>
+    <a href="questionario.html">Questionário</a>
+  </nav>
+  </header>
+
+  <main>
+    <h2>Agenda de Tarefas 🗓️</h2>
+
+    <form id="formTarefa">
+      <input type="text" id="titulo" placeholder="Título da tarefa" required>
+      <input type="date" id="data" required>
+      <select id="periodo" required>
+        <option value="">Selecione o período</option>
+        <option value="Manhã">☀️ Manhã</option>
+        <option value="Tarde">🌤️ Tarde</option>
+        <option value="Noite">🌙 Noite</option>
+      </select>
+      <button type="submit">Adicionar Tarefa</button>
+    </form>
+
+    <div class="tarefas" id="listaTarefas"></div>
+  </main>
+
+  
+
+<link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+<script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+ 
+<div id="agendamento-google"></div>
+
+<script>
+(function() {
+  var target = document.getElementById('agendamento-google'); // Agora o alvo é o DIV
+  window.addEventListener('load', function() {
+    calendar.schedulingButton.load({
+      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2MhNUx_ZeC8c_gI1nqwiQ074uazwY_y6J6SFp0Sf0Q_2edfWmMgVzdS8KG_OZwjRN4F99g4Xyx?gv=true',
+      color: '#039BE5',
+      label: 'Agendar um compromisso',
+      target,
+    });
+  });
+})();
+</script>

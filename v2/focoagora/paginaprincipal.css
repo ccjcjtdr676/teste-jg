@@ -1,0 +1,159 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, Arial, sans-serif;
+}
+
+body {
+  background: #525151;
+  color: #fff;
+  text-align: center;
+}
+
+
+header {
+  background: #464545;
+  padding: 25px;
+  border-bottom: 1px solid #000000;
+}
+
+header h1 {
+  font-family: Bradley Hand, cursive;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #bfbfbf;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover { color: #fff; }
+
+/* ===== SEÇÕES ===== */
+section {
+  padding: 40px 8%;
+}
+
+.intro p, .missao p {
+  max-width: 650px;
+  margin: auto;
+  color: #ccc;
+}
+
+/* ===== FERRAMENTAS ===== */
+.pomodoro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+/* CAIXA DA FERRAMENTA */
+.ferramenta {
+  background: #111;
+  padding: 18px 22px;
+  border-radius: 14px;
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 70%;
+  max-width: 420px;
+  transition: 0.3s;
+}
+
+.ferramenta:hover {
+  transform: translateY(-3px);
+  border-color: #777;
+}
+
+/* LINK DA FERRAMENTA */
+.ferramenta a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* ===== NOVOS BOTÕES BONITOS ===== */
+.info-btn, .questionario, .agenda {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 50%;
+  font-size: 14px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffffff, #0011ff);
+  color: white;
+  transition: 0.3s;
+  box-shadow: 0 0 0px transparent;
+}
+
+.info-btn:hover, .questionario:hover, .agenda:hover {
+  background: linear-gradient(135deg, #0011ff, #ffffff);
+  box-shadow: 0 0 10px #777;
+}
+
+
+.descricao {
+  display: none;
+  width: 100%;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+
+.caixa-dicas ul {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+}
+
+.explicacao {
+  display: none;
+  margin-bottom: 12px;
+  color: #aaa;
+}
+
+/* ===== DEPOIMENTOS ===== */
+.depoimentos-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.depoimento {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  width: 65%;
+  max-width: 500px;
+}
+
+.depoimento span {
+  color: #666;
+}
+.footer {
+  background-color: #444;
+  margin-top: 50px;
+  padding: 15px 0;
+  background: #1b1b1b;
+  color: #00aeff;
+  text-align: center;
+  font-size: 1em;
+}

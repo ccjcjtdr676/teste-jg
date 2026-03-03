@@ -1,0 +1,155 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #727171;
+  color: #f1f1f1;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.titulo {
+  font-family: Blippo, fantasy;
+  text-align: center;
+  font-size: 2.5em;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-shadow: 3px 3px 8px rgb(1, 196, 255);
+}
+
+
+.subtitulo {
+  text-align: center;
+  color: #34a6e7;
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+.destaque {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.perguntas {
+  max-width: 800px;
+  margin: auto;
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+  color: #09a7e6;
+  margin-top: 20px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+.botao-centro {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.botao-centro a {
+  color: #fff;
+  background: #003cff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.botao-centro a:hover {
+  background: #ffffff;
+  color: #111;
+}
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 300px;
+  width: 80%;
+  border-radius: 10px;
+}
+.footer {
+  margin-top: 50px;
+  padding: 15px 0;
+  color: #00aeff;
+  text-align: center;
+  font-size: 1em;
+}
+body {
+  background: #1b1b1b;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.titulo {
+  font-family: Blippo, fantasy;
+  font-size: 2.5em;
+  margin: 20px 0;
+  text-shadow: 3px 3px 8px rgba(0,0,0,0.6);
+}
+
+.container {
+  margin-top: 40px;
+}
+
+#time {
+  font-size: 4em;
+  margin: 10px 0;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  width: 180px;
+  padding: 12px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  background: #3a6ea5;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4d8ad1;
+}
+
+.footer {
+  margin-top: 60px;
+  padding: 14px;
+  background: #111;
+  font-size: 1em;
+}
+.config {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.config label {
+  font-size: 1em;
+}
+
+.config input {
+  width: 120px;
+  padding: 6px;
+  text-align: center;
+  margin: 0 auto;
+  border-radius: 6px;
+  border: none;
+}

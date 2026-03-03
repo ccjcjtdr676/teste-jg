@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foca Agora | Progresso de Tarefas</title>
+  <link rel="stylesheet" href="agenda-progresso.css">
+</head>
+<body>
+  <div class="card">
+    <h1>📅 Agenda de Tarefas</h1>
+    <!-- Google Calendar Appointment Scheduling begin -->
+<link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+<script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+<script>
+(function() {
+  var target = document.currentScript;
+  window.addEventListener('load', function() {
+    calendar.schedulingButton.load({
+      url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2MhNUx_ZeC8c_gI1nqwiQ074uazwY_y6J6SFp0Sf0Q_2edfWmMgVzdS8KG_OZwjRN4F99g4Xyx?gv=true',
+      color: '#f6f6f6',
+      label: 'Agendar um compromisso',
+      target,
+    });
+  });
+})();
+</script>
+<!-- end Google Calendar Appointment Scheduling -->
+
+  <a id="voltar" href="paginaprincipal.html">⬅ Tela Inicial</a>
+
+  <script src="agenda-progresso.js"></script>
+</body>
+</html>
