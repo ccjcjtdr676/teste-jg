@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="paginaprincipal.css">
+  <title>Foca Agora | Vença a Procrastinação</title>
+</head>
+<body>
+
+  <header>
+    <h1>Foco Δgora</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quemsomos.html">Quem Somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h2>Bem-vindo ao Foco Δgora!</h2>
+    <p>Nosso objetivo é ajudar você a vencer a procrastinação, melhorar sua produtividade e conquistar seus objetivos de forma leve e equilibrada.</p>
+  </section>
+
+<section class="pomodoro">
+  <div class="ferramenta">
+    <a href="pomodoro.html">Pomodoro</a>
+    <button class="info-btn" onclick="mostrarDescricao(0)">?</button>
+    <span class="descricao" id="desc0">Timer de 25 min de foco + 5 min de pausa para aumentar sua produtividade.</span>
+  </div>
+
+  <div class="ferramenta">
+    <a href="questionario.html">Questionário</a>
+    <button class="info-btn" onclick="mostrarDescricao(1)">?</button>
+    <span class="descricao" id="desc1">Responda e receba recomendações personalizadas para melhorar seus hábitos.</span>
+  </div>
+
+  <div class="ferramenta">
+    <a href="agenda-progresso.html">Agenda</a>
+    <button class="info-btn" onclick="mostrarDescricao(2)">?</button>
+    <span class="descricao" id="desc2">Organize suas atividades diárias e acompanhe seu progresso.</span>
+  </div>
+</section>
+
+
+  <section class="motivacional">
+    <h2>"O melhor momento para começar é agora."</h2>
+  </section>
+
+  <section class="caixa-dicas">
+    <h2>Dicas Rápidas Contra a Procrastinação</h2>
+    <ul class="dicas">
+      <li onclick="mostrarDica(0)">✔️ Divida grandes tarefas em partes menores.</li>
+      <div class="explicacao">Quebre tarefas grandes em passos simples. Cada etapa concluída gera motivação.</div>
+
+      <li onclick="mostrarDica(1)">✔️ Estabeleça metas realistas e prazos curtos.</li>
+      <div class="explicacao">Use metas diárias pequenas para evitar sobrecarga mental.</div>
+
+      <li onclick="mostrarDica(2)">✔️ Elimine distrações durante o foco.</li>
+      <div class="explicacao">Ambiente limpo + celular longe = mais produtividade.</div>
+
+      <li onclick="mostrarDica(3)">✔️ Recompense-se após concluir tarefas.</li>
+      <div class="explicacao">Treine seu cérebro a associar disciplina a prazer.</div>
+
+      <li onclick="mostrarDica(4)">✔️ Comece pelo mais simples.</li>
+      <div class="explicacao">Iniciar cria impulso. O importante é começar.</div>
+    </ul>
+  </section>
+
+  <section class="depoimentos">
+    <h2>O que dizem nossos usuários</h2>
+    <div class="depoimentos-cards">
+      <div class="depoimento">
+        <p>"Depois que comecei a usar o Foco Agora, consegui organizar meus estudos e evitar atrasos!"</p>
+        <span>— Ana Souza</span>
+      </div>
+      <div class="depoimento">
+        <p>"As ferramentas são simples, mas muito eficazes. Me ajudaram a manter a disciplina diária."</p>
+        <span>— Pedro Lima</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="missao">
+    <h2>Nossa Missão</h2>
+    <p>Ajudar pessoas a superarem a procrastinação com o apoio da tecnologia e do autoconhecimento, promovendo mais equilíbrio, foco e bem-estar.</p>
+  </section>
+
+  <footer class="footer">
+  <p>Equipe: Rômulo • Pablo • Matheus • Pedro — Senac Tec</p>
+</footer>
+
+
+<script src="paginainicial.js"></script>
+</body>
+</html>

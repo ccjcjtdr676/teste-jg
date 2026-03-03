@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@500;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter','Poppins',sans-serif;line-height:1.7;background:var(--bg-main);color:var(--text-primary);transition:background .5s,color .5s;}
+:root{--bg-main:#f3f5f9;--bg-card:rgba(255,255,255,0.7);--glass-border:rgba(0,0,0,0.08);--text-primary:#121212;--text-secondary:#555;--accent:#2d82ff;--accent-alt:#00bfa5;--blur:18px;--shadow:rgba(0,0,0,0.08);}
+body.dark-mode{--bg-main:#0b0e13;--bg-card:rgba(20,23,28,0.7);--glass-border:rgba(255,255,255,0.08);--text-primary:#e8edf4;--text-secondary:#a4aab4;--accent:#58a6ff;--accent-alt:#00ffc6;}
+header{text-align:center;padding:1.5rem;background:rgba(255,255,255,0.4);backdrop-filter:blur(var(--blur));border-bottom:1px solid var(--glass-border);}
+header h1{font-size:1.8rem;font-weight:700;background:linear-gradient(135deg,var(--accent),var(--accent-alt));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+main{max-width:900px;margin:3rem auto;background:var(--bg-card);border:1px solid var(--glass-border);border-radius:20px;padding:2.5rem;box-shadow:0 10px 35px var(--shadow);backdrop-filter:blur(var(--blur));animation:fadeIn .9s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+main h2{text-align:center;font-size:1.8rem;margin-bottom:1.5rem;background:linear-gradient(135deg,var(--accent),var(--accent-alt));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+main p{color:var(--text-secondary);text-align:justify;margin-bottom:2rem;}
+#sairbtn{display:block;text-align:center;background:linear-gradient(135deg,var(--accent),var(--accent-alt));color:#fff;border:none;border-radius:12px;padding:.9rem 2rem;font-weight:600;text-decoration:none;box-shadow:0 8px 18px rgba(45,130,255,0.2);transition:all .3s;}
+#sairbtn:hover{transform:translateY(-3px) scale(1.03);}
+footer{text-align:center;padding:1.5rem;font-size:.9rem;color:var(--text-secondary);border-top:1px solid var(--glass-border);}
+.theme-toggle{position:fixed;bottom:1.5rem;right:1.5rem;border:none;background:var(--accent);color:#fff;font-size:1.2rem;border-radius:50%;padding:.7rem .8rem;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,0.15);transition:transform .3s,background .3s;z-index:100;}
+.theme-toggle:hover{transform:rotate(20deg);background:var(--accent-alt);}

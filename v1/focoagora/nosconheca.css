@@ -1,0 +1,112 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+}
+
+
+.titulo {
+  font-size: 2.5em;
+  color: #00ccff;
+  margin-top: 40px;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  font-size: 1.2em;
+  color: #aaa;
+  margin-bottom: 40px;
+}
+
+
+.perguntas {
+  background: #111;
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  text-align: left;
+}
+
+.sobre h2 {
+  color: #00ccff;
+  margin-top: 25px;
+  font-size: 1.5em;
+}
+
+.sobre p {
+  color: #ccc;
+  margin-top: 10px;
+  font-size: 1em;
+}
+
+.botao-centro {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.botao-centro a {
+  display: inline-block;
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.botao-centro a:hover {
+  background: #fff;
+  color: #000;
+}
+
+
+a {
+  color: #ccc;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #fff;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 600px) {
+  .titulo {
+    font-size: 2em;
+  }
+
+  .subtitulo {
+    font-size: 1em;
+  }
+
+  .perguntas {
+    width: 95%;
+    padding: 25px;
+  }
+
+  .sobre h2 {
+    font-size: 1.3em;
+  }
+
+  .sobre p {
+    font-size: 0.95em;
+  }
+}
+.footer {
+  margin-top: 50px;
+  padding: 15px 0;
+  background: #1b1b1b;
+  color: #00aeff;
+  text-align: center;
+  font-size: 1em;
+}

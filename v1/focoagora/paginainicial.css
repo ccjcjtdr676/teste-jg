@@ -1,0 +1,253 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== ESTILO GERAL ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #121212; /* preto suave */
+  color: #e6e6e6; /* cinza claro */
+  line-height: 1.6;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #fff;
+}
+
+/* ===== SEÇÃO INTRO ===== */
+.intro {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #1a1a1a;
+  border-bottom: 2px solid #333;
+}
+
+.intro h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.intro p {
+  color: #d1d1d1;
+  max-width: 700px;
+  margin: auto;
+  font-size: 17px;
+}
+
+/* ===== FERRAMENTAS ===== */
+.pomodoro {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 50px 0;
+  background-color: #181818;
+}
+
+.ferramenta, .jogo {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  padding: 25px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  position: relative;
+}
+
+.ferramenta a, .jogo a {
+  display: block;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 18px;
+  margin-bottom: 10px;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.ferramenta a:hover, .jogo a:hover {
+  background-color: #555;
+  transform: scale(1.05);
+}
+
+/* Botão de info */
+.info-btn {
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.info-btn:hover {
+  background-color: #666;
+}
+
+.descricao {
+  display: none;
+  color: #ccc;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* ===== DICAS ===== */
+.caixa-dicas {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #1a1a1a;
+}
+
+.caixa-dicas h2 {
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.dicas {
+  list-style: none;
+  max-width: 700px;
+  margin: auto;
+  text-align: left;
+}
+
+.dicas li {
+  cursor: pointer;
+  background-color: #222;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.dicas li:hover {
+  background-color: #333;
+}
+
+.explicacao {
+  display: none;
+  background-color: #1e1e1e;
+  padding: 10px;
+  border-left: 4px solid #666;
+  margin-bottom: 10px;
+  color: #ccc;
+  border-radius: 4px;
+}
+
+/* ===== DEPOIMENTOS ===== */
+.depoimentos {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #181818;
+}
+
+.depoimentos h2 {
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.depoimentos-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.depoimento {
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.depoimento p {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.depoimento span {
+  color: #888;
+  font-size: 14px;
+}
+
+/* ===== MISSÃO ===== */
+.missao {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #1a1a1a;
+  border-top: 2px solid #333;
+}
+
+.missao h2 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.missao p {
+  color: #d1d1d1;
+  max-width: 700px;
+  margin: auto;
+  font-size: 17px;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #0f0f0f;
+  color: #999;
+  font-size: 14px;
+  border-top: 2px solid #333;
+}
+
+footer a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}

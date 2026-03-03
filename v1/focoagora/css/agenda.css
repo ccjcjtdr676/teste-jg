@@ -1,0 +1,332 @@
+:root {
+  --azul-escuro: #004a8d;
+  --azul-claro: #00b4d8;
+  --branco: #ffffff;
+  --fundo: #a8d0e6;
+  --texto: #03396c;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 90px 0 60px;
+}
+
+/* === HEADER === */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+}
+
+header a {
+  text-decoration: none;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 0; /* Removido o gap */
+}
+
+.logo-area img {
+  width: 50px;
+  height: auto;
+}
+
+.logo-area h1 {
+  font-size: 1.6rem;
+  color: var(--branco);
+  margin: 0;
+  margin-left: 10px; /* Adicionado margin para substituir o gap */
+}
+
+/* === NAVEGAÇÃO === */
+nav {
+  display: flex;
+  gap: 0; /* Removido o gap */
+}
+
+nav a {
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+  padding: 0 12px; /* Adicionado padding para espaçamento */
+}
+
+nav a:hover {
+  color: var(--azul-claro);
+}
+
+/* === BOTÃO HAMBURGUER === */
+#hamburger-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--branco);
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 1001;
+  padding: 5px;
+  margin-left: 15px; /* Adicionado margin para separar do logo */
+}
+
+/* === CONTEÚDO PRINCIPAL === */
+main {
+  width: 90%;
+  max-width: 700px;
+  background-color: var(--branco);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  margin: 20px 0 80px;
+}
+
+h2 {
+  text-align: center;
+  color: var(--azul-escuro);
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+/* === FORMULÁRIOS === */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, button {
+  padding: 10px 15px;
+  border: 2px solid var(--azul-escuro);
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: var(--azul-claro);
+  box-shadow: 0 0 5px rgba(0, 180, 216, 0.3);
+}
+
+button {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background-color: var(--azul-claro);
+  transform: translateY(-1px);
+}
+
+/* === LISTA DE TAREFAS === */
+.tarefas {
+  margin-top: 30px;
+}
+
+.tarefa {
+  background-color: var(--fundo);
+  border-left: 6px solid var(--azul-escuro);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  transition: transform 0.2s ease;
+}
+
+.tarefa:hover {
+  transform: translateY(-2px);
+}
+
+.tarefa-info {
+  text-align: left;
+  flex: 1;
+  min-width: 200px;
+}
+
+.tarefa button {
+  background-color: var(--azul-claro);
+  padding: 8px 15px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.tarefa button:hover {
+  background-color: var(--azul-escuro);
+}
+
+/* === FOOTER === */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.95rem;
+  box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+}
+
+footer span {
+  color: var(--azul-claro);
+  font-weight: 600;
+}
+
+/* ===================================== */
+/* MEDIA QUERIES (Responsividade)        */
+/* ===================================== */
+@media (max-width: 768px) {
+  body {
+    padding-top: 80px;
+    padding-bottom: 50px;
+  }
+  
+  header {
+    padding: 10px 20px;
+  }
+  
+  .logo-area h1 {
+    font-size: 1.4rem;
+    margin-left: 8px; /* Ajustado para mobile */
+  }
+  
+  nav a {
+    padding: 0 10px; /* Ajustado para mobile */
+  }
+  
+  main {
+    padding: 25px;
+    margin: 15px 0 70px;
+    width: 95%;
+  }
+  
+  h2 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  #hamburger-btn {
+    display: block;
+  }
+
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--azul-escuro);
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-top: 80px;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.3);
+    transition: right 0.3s ease-in-out;
+    z-index: 999;
+  }
+  
+  nav.active {
+    right: 0;
+  }
+  
+  nav a {
+    width: 100%;
+    padding: 15px 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1.1rem;
+  }
+  
+  .logo-area {
+    width: auto;
+  }
+
+  .logo-area h1 {
+    margin-left: 5px; /* Ajustado para mobile pequeno */
+  }
+
+  main {
+    padding: 20px;
+    margin: 10px 0 60px;
+  }
+  
+  .tarefa {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  
+  .tarefa-info {
+    margin-bottom: 10px;
+    text-align: center;
+    min-width: auto;
+  }
+  
+  .tarefa button {
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  footer {
+    padding: 12px 0;
+    font-size: 0.85rem;
+  }
+  
+  input, select, button {
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 360px) {
+  header {
+    padding: 8px 15px;
+  }
+  
+  .logo-area h1 {
+    font-size: 1.2rem;
+    margin-left: 5px;
+  }
+  
+  main {
+    padding: 15px;
+    margin: 10px 0 50px;
+  }
+  
+  h2 {
+    font-size: 1.4rem;
+  }
+}

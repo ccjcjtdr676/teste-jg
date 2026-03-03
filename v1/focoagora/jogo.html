@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Clique</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #000000;
+            /* fundo preto */
+            color: #ffffff;
+            /* texto branco por padrão */
+        }
+
+        h1 {
+            margin-top: 20px;
+            color: #ffea00;
+            /* título em amarelo */
+        }
+
+        #jogo-container {
+            margin: 30px auto;
+            width: 300px;
+            height: 300px;
+            position: relative;
+            border: 3px solid #ffea00;
+            /* borda amarelo */
+            background: #000000;
+            /* fundo preto */
+        }
+
+        .quadrado {
+            width: 50px;
+            height: 50px;
+            background-color: #ffea00;
+            /* quadrado amarelo */
+            position: absolute;
+            cursor: pointer;
+            border-radius: 8px;
+            border: 2px solid #ffffff;
+            /* contorno branco */
+        }
+
+        #pontuacao,
+        #timer {
+            font-size: 20px;
+            margin-top: 10px;
+            color: #ffea00;
+            /* amarelo */
+        }
+
+        /* Estilo do botão Voltar */
+        #voltar {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ffea00;
+            /* amarelo */
+            color: #000000;
+            /* texto preto */
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        #voltar:hover {
+            background-color: #000000;
+            /* preto */
+            color: #ffea00;
+            /* texto amarelo */
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(255, 255, 0, 0.5);
+            /* sombra amarela */
+        }
+
+        /* Botões gerais */
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ffea00;
+            /* amarelo */
+            color: #000000;
+            /* texto preto */
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #000000;
+            /* preto */
+            color: #ffea00;
+            /* amarelo */
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(255, 255, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Jogo para Desestressar</h1>
+    <div id="jogo-container"></div>
+    <div id="pontuacao">Pontuação: 0</div>
+    <div id="timer">Tempo: 30s</div>
+    <button id="reiniciar">Reiniciar Jogo</button>
+
+    <script>
+        const container = document.getElementById("jogo-container");
+        const pontuacaoDisplay = document.getElementById("pontuacao");
+        const timerDisplay = document.getElementById("timer");
+        const reiniciarBtn = document.getElementById("reiniciar");
+
+        let pontuacao = 0;
+        let tempo = 30;
+        let jogoAtivo = false;
+        let quadrado;
+
+        function criarQuadrado() {
+            quadrado = document.createElement("div");
+            quadrado.classList.add("quadrado");
+            quadrado.style.backgroundColor = getRandomColor();
+            quadrado.style.top = Math.random() * 250 + "px";
+            quadrado.style.left = Math.random() * 250 + "px";
+
+            quadrado.onclick = () => {
+                pontuacao++;
+                pontuacaoDisplay.innerText = "Pontuação: " + pontuacao;
+                moverQuadrado();
+            }
+
+            container.appendChild(quadrado);
+        }
+
+        function moverQuadrado() {
+            quadrado.style.top = Math.random() * 250 + "px";
+            quadrado.style.left = Math.random() * 250 + "px";
+            quadrado.style.backgroundColor = getRandomColor();
+        }
+
+        function getRandomColor() {
+            const cores = ["red", "blue", "green", "orange", "purple", "pink"];
+            return cores[Math.floor(Math.random() * cores.length)];
+        }
+
+        function iniciarJogo() {
+            pontuacao = 0;
+            tempo = 30;
+            jogoAtivo = true;
+            pontuacaoDisplay.innerText = "Pontuação: 0";
+            timerDisplay.innerText = "Tempo: 30s";
+
+            if (!quadrado) criarQuadrado();
+
+            const timer = setInterval(() => {
+                if (!jogoAtivo) {
+                    clearInterval(timer);
+                    return;
+                }
+
+                tempo--;
+                timerDisplay.innerText = "Tempo: " + tempo + "s";
+
+                if (tempo <= 0) {
+                    jogoAtivo = false;
+                    alert("Tempo acabou! Sua pontuação: " + pontuacao);
+                }
+            }, 1000);
+        }
+
+        reiniciarBtn.onclick = () => iniciarJogo();
+
+        window.onload = iniciarJogo;
+    </script>
+    <br><br><br>
+    <a id="voltar" href="paginaprincipal.html">Voltar </a>
+
+</body>
+
+</html>
